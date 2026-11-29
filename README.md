@@ -7,18 +7,18 @@
 
 | 📅 北京时间 | 🌤️ 今日天气 |
 | :---: | :---: |
-| **2026-11-28 14:15:36** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
+| **2026-11-29 13:34:58** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
 
 </div>
 
 ---
 
 ### 📰 Hacker News 热点 (Top 5)
-1. [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev)
-2. [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)
-3. [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh)
-4. [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)
-5. [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer)
+1. [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
+2. [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)
+3. [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
+4. [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
+5. [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
 
 
 ---
@@ -30,6 +30,6 @@
 
 ---
 <div align="right">
-  Last Automated Update: 2026-11-28 14:15:36 <br>
+  Last Automated Update: 2026-11-29 13:34:58 <br>
   <i>Powered by Python & GitHub Actions</i>
 </div>
