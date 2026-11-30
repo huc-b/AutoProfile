@@ -7,18 +7,18 @@
 
 | 📅 北京时间 | 🌤️ 今日天气 |
 | :---: | :---: |
-| **2026-11-29 13:34:58** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
+| **2026-11-30 14:07:28** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
 
 </div>
 
 ---
 
 ### 📰 Hacker News 热点 (Top 5)
-1. [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
-2. [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)
-3. [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
-4. [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
-5. [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
+1. [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
+2. [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
+3. [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum)
+4. [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies)
+5. [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
 
 
 ---
@@ -30,6 +30,6 @@
 
 ---
 <div align="right">
-  Last Automated Update: 2026-11-29 13:34:58 <br>
+  Last Automated Update: 2026-11-30 14:07:28 <br>
   <i>Powered by Python & GitHub Actions</i>
 </div>
