@@ -7,18 +7,18 @@
 
 | 📅 北京时间 | 🌤️ 今日天气 |
 | :---: | :---: |
-| **2026-12-01 22:13:56** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
+| **2026-12-03 04:01:52** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
 
 </div>
 
 ---
 
 ### 📰 Hacker News 热点 (Top 5)
-1. [Advent of Code 2026](https://adventofcode.com/2026)
-2. [Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad](https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/)
-3. [Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/)
-4. [Bob's Company](https://lucumr.pocoo.org/2026/11/28/bob/)
-5. [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html)
+1. [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+2. [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me)
+3. [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)
+4. [Zig gets improved float parser/formatter](https://codeberg.org/ziglang/zig/pulls/37793)
+5. [Subminute CI](https://engineering.moab.com/posts/subminute-ci/)
 
 
 ---
@@ -30,6 +30,6 @@
 
 ---
 <div align="right">
-  Last Automated Update: 2026-12-01 22:13:56 <br>
+  Last Automated Update: 2026-12-03 04:01:52 <br>
   <i>Powered by Python & GitHub Actions</i>
 </div>
