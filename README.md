@@ -7,18 +7,18 @@
 
 | 📅 北京时间 | 🌤️ 今日天气 |
 | :---: | :---: |
-| **2026-12-13 19:39:25** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
+| **2026-12-14 20:24:44** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
 
 </div>
 
 ---
 
 ### 📰 Hacker News 热点 (Top 5)
-1. [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)
-2. [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
-3. [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
-4. [The extended Riemann hypothesis](https://math.mit.edu/~drew/erh/)
-5. [Ace Music V1 Flash: Local open weight text to song](https://github.com/ACE-Music/ACE-Music-V1-Flash)
+1. [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/)
+2. [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
+3. [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/)
+4. [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
+5. [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)
 
 
 ---
@@ -30,6 +30,6 @@
 
 ---
 <div align="right">
-  Last Automated Update: 2026-12-13 19:39:25 <br>
+  Last Automated Update: 2026-12-14 20:24:44 <br>
   <i>Powered by Python & GitHub Actions</i>
 </div>
