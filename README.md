@@ -7,18 +7,18 @@
 
 | 📅 北京时间 | 🌤️ 今日天气 |
 | :---: | :---: |
-| **2026-12-14 20:24:44** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
+| **2026-12-16 02:16:53** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
 
 </div>
 
 ---
 
 ### 📰 Hacker News 热点 (Top 5)
-1. [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/)
-2. [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
-3. [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/)
-4. [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
-5. [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)
+1. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+2. [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)
+3. [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074)
+4. [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby)
+5. [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
 
 
 ---
@@ -30,6 +30,6 @@
 
 ---
 <div align="right">
-  Last Automated Update: 2026-12-14 20:24:44 <br>
+  Last Automated Update: 2026-12-16 02:16:53 <br>
   <i>Powered by Python & GitHub Actions</i>
 </div>
