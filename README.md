@@ -7,18 +7,18 @@
 
 | 📅 北京时间 | 🌤️ 今日天气 |
 | :---: | :---: |
-| **2026-12-19 11:50:42** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
+| **2026-12-20 11:38:43** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
 
 </div>
 
 ---
 
 ### 📰 Hacker News 热点 (Top 5)
-1. [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
-2. [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
-3. [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
-4. [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
-5. [Muse Video 2](https://dev.meta.ai/models/muse-video)
+1. [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
+2. [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
+3. [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
+4. [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
+5. [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
 
 
 ---
@@ -30,6 +30,6 @@
 
 ---
 <div align="right">
-  Last Automated Update: 2026-12-19 11:50:42 <br>
+  Last Automated Update: 2026-12-20 11:38:43 <br>
   <i>Powered by Python & GitHub Actions</i>
 </div>
