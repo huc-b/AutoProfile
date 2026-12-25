@@ -7,18 +7,18 @@
 
 | 📅 北京时间 | 🌤️ 今日天气 |
 | :---: | :---: |
-| **2026-12-24 12:51:47** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
+| **2026-12-25 12:37:57** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
 
 </div>
 
 ---
 
 ### 📰 Hacker News 热点 (Top 5)
-1. [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
-2. [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
-3. [Shellvetica](https://eieio.games/shellvetica/)
-4. [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
-5. [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
+1. [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
+2. [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
+3. [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
+4. [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
+5. [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)
 
 
 ---
@@ -30,6 +30,6 @@
 
 ---
 <div align="right">
-  Last Automated Update: 2026-12-24 12:51:47 <br>
+  Last Automated Update: 2026-12-25 12:37:57 <br>
   <i>Powered by Python & GitHub Actions</i>
 </div>
