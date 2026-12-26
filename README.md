@@ -7,18 +7,18 @@
 
 | 📅 北京时间 | 🌤️ 今日天气 |
 | :---: | :---: |
-| **2026-12-25 12:37:57** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
+| **2026-12-26 12:34:57** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
 
 </div>
 
 ---
 
 ### 📰 Hacker News 热点 (Top 5)
-1. [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
-2. [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
-3. [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
-4. [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
-5. [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)
+1. [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
+2. [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)
+3. [Inference Cooperative](https://docs.inference.coop/)
+4. [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
+5. [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)
 
 
 ---
@@ -30,6 +30,6 @@
 
 ---
 <div align="right">
-  Last Automated Update: 2026-12-25 12:37:57 <br>
+  Last Automated Update: 2026-12-26 12:34:57 <br>
   <i>Powered by Python & GitHub Actions</i>
 </div>
