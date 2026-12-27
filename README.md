@@ -7,18 +7,18 @@
 
 | 📅 北京时间 | 🌤️ 今日天气 |
 | :---: | :---: |
-| **2026-12-26 12:34:57** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
+| **2026-12-27 12:17:03** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
 
 </div>
 
 ---
 
 ### 📰 Hacker News 热点 (Top 5)
-1. [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
-2. [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)
-3. [Inference Cooperative](https://docs.inference.coop/)
-4. [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
-5. [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)
+1. [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
+2. [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
+3. [Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer)
+4. [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
+5. [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
 
 
 ---
@@ -30,6 +30,6 @@
 
 ---
 <div align="right">
-  Last Automated Update: 2026-12-26 12:34:57 <br>
+  Last Automated Update: 2026-12-27 12:17:03 <br>
   <i>Powered by Python & GitHub Actions</i>
 </div>
