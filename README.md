@@ -7,18 +7,18 @@
 
 | 📅 北京时间 | 🌤️ 今日天气 |
 | :---: | :---: |
-| **2026-12-31 12:58:38** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
+| **2027-01-01 13:20:52** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
 
 </div>
 
 ---
 
 ### 📰 Hacker News 热点 (Top 5)
-1. [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
-2. [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
-3. [Computer, Please](https://computerplease.dev/)
-4. [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
-5. [Vegetables are now half as nutritious than 60 years ago](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html)
+1. [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)
+2. [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/)
+3. [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
+4. [Squid reveal a different evolutionary route to complex nervous systems](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/)
+5. [Brain scans show children with ADHD fall into 2 opposite neurological profiles](https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles)
 
 
 ---
@@ -30,6 +30,6 @@
 
 ---
 <div align="right">
-  Last Automated Update: 2026-12-31 12:58:38 <br>
+  Last Automated Update: 2027-01-01 13:20:52 <br>
   <i>Powered by Python & GitHub Actions</i>
 </div>
