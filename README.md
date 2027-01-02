@@ -7,18 +7,18 @@
 
 | 📅 北京时间 | 🌤️ 今日天气 |
 | :---: | :---: |
-| **2027-01-01 13:20:52** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
+| **2027-01-02 12:50:13** | <img src="https://wttr.in/Beijing?format=%c+%t+%w&m" height="25"> |
 
 </div>
 
 ---
 
 ### 📰 Hacker News 热点 (Top 5)
-1. [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)
-2. [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/)
-3. [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
-4. [Squid reveal a different evolutionary route to complex nervous systems](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/)
-5. [Brain scans show children with ADHD fall into 2 opposite neurological profiles](https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles)
+1. [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html)
+2. [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014)
+3. [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
+4. [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
+5. [Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer](https://ooopsie.dev/)
 
 
 ---
@@ -30,6 +30,6 @@
 
 ---
 <div align="right">
-  Last Automated Update: 2027-01-01 13:20:52 <br>
+  Last Automated Update: 2027-01-02 12:50:13 <br>
   <i>Powered by Python & GitHub Actions</i>
 </div>
